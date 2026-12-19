@@ -4,6 +4,11 @@ Newest first. Every version is on the [releases page](https://github.com/microad
 
 ---
 
+## Zenith 1.8.14
+
+### 🐞 Fixed
+- Customize skins and dyes on your armor no longer flip back to the original colours when you move, hit or switch items.
+
 ## Zenith 1.8.13
 
 ### 🐞 Fixed
