@@ -65,6 +65,5 @@ A launcher is in the works: sign in with Microsoft, and it installs Minecraft, F
 ## Licence
 
 Zenith is © microadjust, all rights reserved. You may download and use it; you may not re-upload or redistribute it.
-Third-party notices (Odin, NEU repo, SkyHanni-REPO, SkyShards) are inside the jar in `THIRD_PARTY_NOTICES.md`.
 
 Zenith is not affiliated with Hypixel, Mojang or Microsoft.
