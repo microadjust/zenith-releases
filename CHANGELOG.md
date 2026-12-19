@@ -4,6 +4,14 @@ Newest first. Every version is on the [releases page](https://github.com/microad
 
 ---
 
+## Zenith 1.8.13
+
+### 🐞 Fixed
+- The game crashed when you pressed Esc with some window sizes (odd width or height). Sorry!
+
+### ✨ New
+- **Animated Customize models:** the Karambit plays an inspect animation and the Butterfly Knife flips when you take them in hand; press the slot's hotbar key again to replay it. The Halo now floats above your head and glows.
+
 ## Zenith 1.8.12
 
 ### ✨ New
