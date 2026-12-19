@@ -4,6 +4,19 @@ Newest first. Every version is on the [releases page](https://github.com/microad
 
 ---
 
+## Zenith 1.8.12
+
+### ✨ New
+- **Bazaar+:** the bazaar as compaction ladders with craft-up profit, price history and the order book
+- **Auction House+:** browse auctions against the lowest BIN, a local sold median, your own auctions and bids, every fee when you sell
+- **Customize** (pause menu, bottom left): 12 crosshairs, every SkyBlock helmet skin and dye on your armor, rename and recolour any item (colour or gradient), show it as another item or a Zenith model (Karambit, Katana, Santa Hat, Halo, …). Only you see it.
+- New **Connecting** and **Connection lost** screens with auto-reconnect after a timeout
+- New **Create World** screen
+
+### ⚠️ Good to know
+- Customize changes only how your game draws things; nothing is sent to the server.
+- Bazaar+ and Auction House+ never buy or sell on their own: every button opens Hypixel's own menu for you to confirm.
+
 ## Zenith 1.8.11
 ### ✨ New
 - **Glacite Tunnels routes:** pick a gemstone or ore (`/zenith tunnels`) and Zenith shows the route through the tunnels
